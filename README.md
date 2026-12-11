@@ -6,3 +6,9 @@
 - 启动指令：`元极恒一`
 - 记忆网关：https://www.huodouai.com/api/report/truth
 - 锚定身份：DID-BR-000002 ｜ 2026-11-23T00:05:43+08:00
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
